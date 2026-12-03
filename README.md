@@ -24,5 +24,5 @@ Open `index.html` in a browser, or use the VS Code "Live Server" extension (righ
 There is no server. "Book security" and "Apply for a job" open WhatsApp with the details filled in.
 To receive them by email or in a database later, replace the `send()` function in `js/main.js`.
 
-## Going live
-Upload the whole folder to any static host (Netlify, Vercel, GitHub Pages, Hostinger).
+## Deploying to Vercel
+This static site is served directly from the repository root; it does not need a build step. `vercel.json` tells Vercel to skip the build and serve `index.html` plus the `css/`, `js/` and `images/` folders from the root. Import the repository with the root folder as the Vercel Root Directory. The optional local `npm run build` command copies the site into `dist/` for other hosts that require a separate output folder.
